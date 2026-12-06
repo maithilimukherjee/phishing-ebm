@@ -1,0 +1,78 @@
+{
+  "full_30": {
+    "variant": "full_30",
+    "n_features": 30,
+    "train_seconds": 16.668,
+    "holdout": {
+      "accuracy_pct": 94.66,
+      "precision_pct": 94.34,
+      "recall_pct": 96.18,
+      "f1_pct": 95.25,
+      "roc_auc_pct": 99.08,
+      "latency_ms_per_sample": 0.0057,
+      "confusion_matrix": [
+        [
+          909,
+          71
+        ],
+        [
+          47,
+          1184
+        ]
+      ]
+    },
+    "cross_validation_10fold": {},
+    "top_10_terms": [
+      {
+        "rank": 1,
+        "term": "url_of_anchor",
+        "mean_abs_score": 2.25179
+      },
+      {
+        "rank": 2,
+        "term": "prefix_suffix",
+        "mean_abs_score": 2.16325
+      },
+      {
+        "rank": 3,
+        "term": "sslfinal_state",
+        "mean_abs_score": 1.74874
+      },
+      {
+        "rank": 4,
+        "term": "web_traffic",
+        "mean_abs_score": 0.6743
+      },
+      {
+        "rank": 5,
+        "term": "having_ip_address",
+        "mean_abs_score": 0.66948
+      },
+      {
+        "rank": 6,
+        "term": "links_pointing_to_page",
+        "mean_abs_score": 0.66083
+      },
+      {
+        "rank": 7,
+        "term": "links_in_tags",
+        "mean_abs_score": 0.62136
+      },
+      {
+        "rank": 8,
+        "term": "having_sub_domain",
+        "mean_abs_score": 0.61369
+      },
+      {
+        "rank": 9,
+        "term": "dnsrecord",
+        "mean_abs_score": 0.57466
+      },
+      {
+        "rank": 10,
+        "term": "sfh",
+        "mean_abs_score": 0.47109
+      }
+    ]
+  }
+}

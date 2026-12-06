@@ -1,11 +1,9 @@
-# Virtual environments
+# Virtual environments & caches
 .venv/
 venv/
 env/
 ENV/
 *.egg-info/
-
-# Byte-compiled / cache files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -13,23 +11,13 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 
-# Serialized model artifacts
+# Large model weights (keep results/ tracked so visitors see metrics & charts)
 models/*.joblib
 models/*.pkl
 models/*.sav
 
-# Datasets (keep directory, ignore large/cached CSVs)
-data/*.csv
-!data/.gitkeep
-
-# Generated evaluation & comparison outputs
-results/*.png
-results/*.jpg
-results/*.jpeg
-results/*.csv
-results/*.json
-results/*.md
-!results/.gitkeep
+# Optional: uncomment the next line if you do not want the ~56.8 MB CSV in Git history
+# data/Phishing_URL_Dataset.csv
 
 # OS & editor files
 .DS_Store

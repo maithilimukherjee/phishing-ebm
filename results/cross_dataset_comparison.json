@@ -1,0 +1,190 @@
+{
+  "uci_30": {
+    "display_name": "UCI Phishing (30-Feat)",
+    "citation": "Mohammad et al. (2012)",
+    "feature_style": "Discretized ternary (-1, 0, 1)",
+    "n_samples": 11055,
+    "n_train": 8844,
+    "n_test": 2211,
+    "n_features": 30,
+    "phishing_count": 6157,
+    "legitimate_count": 4898,
+    "phishing_pct": 55.69,
+    "train_seconds": 17.27,
+    "latency_ms": 0.0073,
+    "accuracy": 94.66,
+    "precision": 94.34,
+    "recall": 96.18,
+    "f1": 95.25,
+    "roc_auc": 99.08,
+    "fpr": 7.24,
+    "fnr": 3.82,
+    "cm": [
+      [
+        909,
+        71
+      ],
+      [
+        47,
+        1184
+      ]
+    ],
+    "top_terms": [
+      {
+        "rank": 1,
+        "term": "url_of_anchor",
+        "is_interaction": false,
+        "score": 2.25179
+      },
+      {
+        "rank": 2,
+        "term": "prefix_suffix",
+        "is_interaction": false,
+        "score": 2.16325
+      },
+      {
+        "rank": 3,
+        "term": "sslfinal_state",
+        "is_interaction": false,
+        "score": 1.74874
+      },
+      {
+        "rank": 4,
+        "term": "web_traffic",
+        "is_interaction": false,
+        "score": 0.6743
+      },
+      {
+        "rank": 5,
+        "term": "having_ip_address",
+        "is_interaction": false,
+        "score": 0.66948
+      },
+      {
+        "rank": 6,
+        "term": "links_pointing_to_page",
+        "is_interaction": false,
+        "score": 0.66083
+      },
+      {
+        "rank": 7,
+        "term": "links_in_tags",
+        "is_interaction": false,
+        "score": 0.62136
+      },
+      {
+        "rank": 8,
+        "term": "having_sub_domain",
+        "is_interaction": false,
+        "score": 0.61369
+      },
+      {
+        "rank": 9,
+        "term": "dnsrecord",
+        "is_interaction": false,
+        "score": 0.57466
+      },
+      {
+        "rank": 10,
+        "term": "sfh",
+        "is_interaction": false,
+        "score": 0.47109
+      }
+    ],
+    "top10_interaction_count": 0
+  },
+  "phiusiil_51": {
+    "display_name": "PhiUSIIL (51-Feat)",
+    "citation": "Prasad & Chandra (2024)",
+    "feature_style": "Continuous + binary + categorical TLD",
+    "n_samples": 235795,
+    "n_train": 188636,
+    "n_test": 47159,
+    "n_features": 51,
+    "phishing_count": 100945,
+    "legitimate_count": 134850,
+    "phishing_pct": 42.81,
+    "train_seconds": 69.58,
+    "latency_ms": 0.0035,
+    "accuracy": 100.0,
+    "precision": 100.0,
+    "recall": 100.0,
+    "f1": 100.0,
+    "roc_auc": 100.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "cm": [
+      [
+        26970,
+        0
+      ],
+      [
+        0,
+        20189
+      ]
+    ],
+    "top_terms": [
+      {
+        "rank": 1,
+        "term": "URLSimilarityIndex",
+        "is_interaction": false,
+        "score": 15.19045
+      },
+      {
+        "rank": 2,
+        "term": "LineOfCode",
+        "is_interaction": false,
+        "score": 10.1597
+      },
+      {
+        "rank": 3,
+        "term": "IsHTTPS",
+        "is_interaction": false,
+        "score": 9.01777
+      },
+      {
+        "rank": 4,
+        "term": "NoOfSubDomain",
+        "is_interaction": false,
+        "score": 2.0948
+      },
+      {
+        "rank": 5,
+        "term": "NoOfSelfRef",
+        "is_interaction": false,
+        "score": 0.89034
+      },
+      {
+        "rank": 6,
+        "term": "LargestLineLength",
+        "is_interaction": false,
+        "score": 0.81092
+      },
+      {
+        "rank": 7,
+        "term": "NoOfImage",
+        "is_interaction": false,
+        "score": 0.80658
+      },
+      {
+        "rank": 8,
+        "term": "TLD",
+        "is_interaction": false,
+        "score": 0.80474
+      },
+      {
+        "rank": 9,
+        "term": "NoOfExternalRef",
+        "is_interaction": false,
+        "score": 0.77672
+      },
+      {
+        "rank": 10,
+        "term": "HasSocialNet",
+        "is_interaction": false,
+        "score": 0.66891
+      }
+    ],
+    "top10_interaction_count": 0
+  }
+}

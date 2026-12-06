@@ -1,0 +1,31 @@
+{
+  "uci_30": {
+    "dataset_key": "uci_30",
+    "dataset_label": "UCI Phishing (30 features)",
+    "n_samples": 11055,
+    "n_features": 30,
+    "train_seconds": 17.272,
+    "artifact": "ebm_uci_30.joblib"
+  },
+  "dataset_2": {
+    "dataset_key": "dataset_2",
+    "dataset_label": "Phishing_URL_Dataset",
+    "n_samples": 235795,
+    "n_features": 51,
+    "train_seconds": 69.584,
+    "artifact": "ebm_dataset_2.joblib",
+    "file": "Phishing_URL_Dataset.csv",
+    "target_col": "label",
+    "dropped_cols": [
+      "FILENAME",
+      "URL",
+      "Domain",
+      "Title"
+    ],
+    "positive_class_meaning": "1 = Phishing, 0 = Legitimate",
+    "class_counts": {
+      "0": 134850,
+      "1": 100945
+    }
+  }
+}

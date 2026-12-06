@@ -1,0 +1,2 @@
+Model,Features,Holdout_Accuracy_%,Precision_%,Recall_%,F1_%,ROC_AUC_%,CV10_Accuracy_%,Latency_ms_per_sample
+EBM (full_30),30,94.66,94.34,96.18,95.25,99.08,N/A,0.0057
